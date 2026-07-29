@@ -53,6 +53,33 @@ Puedes cambiarla fácilmente en `app/main.py` (variable `CLAVE_MAESTRA`).
 - **CISC Monetizador Tool**: $399 MXN
 - **Pack Completo**: $549 MXN
 
+---
+
+## Conectores disponibles
+
+Estos son los servicios ya conectados y listos para usar:
+
+| Conector | Uso principal | Utilidad para vender |
+|---------|---------------|----------------------|
+| **Stripe** | Cobros, clientes, facturas, suscripciones | Cobrar automáticamente tus productos |
+| **Canva** | Diseños, plantillas, brand kits | Crear portadas y creativos de venta |
+| **GitHub** | Repos, código, releases | Distribuir y versionar tus herramientas |
+| **Google Drive** | Archivos y carpetas | Entregar productos a clientes |
+| **Google Calendar** | Eventos y citas | Agendar soporte o entregas |
+| **Gmail** | Correos | Enviar accesos, facturas y seguimiento |
+| **Tasks** | Tareas programadas | Automatizar recordatorios |
+
+### Flujo recomendado de venta automatizada
+
+1. **Canva** → Crear portada / creativo del producto
+2. **Stripe** → Generar link de pago o cobro
+3. **Gmail** → Enviar acceso al cliente después del pago
+4. **Google Drive** → Entregar archivos del producto
+5. **GitHub** → Versionar y mantener el código
+6. **Google Calendar** → Agendar soporte si es necesario
+
+---
+
 ## Notas
 
 - Versión consolidada (julio 2026)
